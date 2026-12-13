@@ -35,8 +35,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/pipeline-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/pipeline.svg" alt="ml pipeline" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/neural-dark.svg" />
+  <img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/neural.svg" alt="neural net" width="100%" />
 </picture>
 
 <br/>
