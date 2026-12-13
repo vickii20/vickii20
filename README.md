@@ -8,7 +8,7 @@
 
  [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
 
-<img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/divider.gif" width="100%" alt="" />
 
 </div>
 
