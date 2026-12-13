@@ -10,10 +10,6 @@
 
 <img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/divider.gif" width="100%" alt="" />
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/terminal.gif" width="640" alt="terminal session" />
-
 </div>
 
 ### now
