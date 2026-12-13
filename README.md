@@ -20,7 +20,7 @@
 
 ### built
 
-**obesity prediction** — xgboost, risk level from daily habits. [demo](https://vickiii.netlify.app/projects/obesity-prediction) · [code](https://github.com/vickii20/human_habits_obesity_prediction)
+**obesity prediction** — obesity risk level from daily habits. [demo](https://vickiii.netlify.app/projects/obesity-prediction) · [code](https://github.com/vickii20/human_habits_obesity_prediction)
 
 **stellar classification** — galaxy / star / quasar from sdss data. [demo](https://vickiii.netlify.app/projects/stellar-prediction) · [code](https://github.com/vickii20/stellar_object_classification)
 
