@@ -2,11 +2,9 @@
 
 # VIGNESH R
 
-`ml engineer` · madurai, india
-
-**math first. code second.**
-
-i build ml systems and actually ship them.
+<a href="https://vickiii.netlify.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1100&color=8B8B8B&center=true&vCenter=true&repeat=true&width=560&height=40&lines=ml+engineer+%C2%B7+madurai%2C+india;math+first.+code+second.;i+build+ml+systems+and+actually+ship+them." alt="ml engineer · math first, code second" />
+</a>
 
 [github](https://github.com/vickii20) · [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
 
@@ -34,22 +32,10 @@ i build ml systems and actually ship them.
 
 `python` `scikit-learn` `xgboost` `pandas` `fastapi` `streamlit` `gemini` `ollama`
 
-### stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vickii20&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&rank_icon=github&bg_color=00000000&text_color=9ca3af&icon_color=ffffff&title_color=ffffff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vickii20&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&rank_icon=github&bg_color=00000000&text_color=374151&icon_color=111111&title_color=111111" alt="github stats" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vickii20&layout=compact&hide_border=true&hide=Jupyter%20Notebook&langs_count=6&bg_color=00000000&text_color=9ca3af&title_color=ffffff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vickii20&layout=compact&hide_border=true&hide=Jupyter%20Notebook&langs_count=6&bg_color=00000000&text_color=374151&title_color=111111" alt="top languages" />
-</picture>
-
-</div>
-
 ---
 
+<div align="center">
 <sub>open to ml / genai work → <a href="mailto:vigneshramamoorthy04@gmail.com">vigneshramamoorthy04@gmail.com</a></sub>
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,100:4b5563&height=90&section=footer" width="100%" alt="" />
+</div>
