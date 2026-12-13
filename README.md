@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=8B8B8B&center=true&vCenter=true&repeat=true&width=640&height=46&lines=ml+engineer+%C2%B7+madurai%2C+india;math+first.+code+second.;i+build+ml+systems+and+actually+ship+them." alt="ml engineer · math first, code second" />
 </a>
 
-[github](https://github.com/vickii20) · [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
+ [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
 
 </div>
 
