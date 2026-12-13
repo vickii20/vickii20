@@ -3,7 +3,7 @@
 # VIGNESH R
 
 <a href="https://vickiii.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1100&color=8B8B8B&center=true&vCenter=true&repeat=true&width=560&height=40&lines=ml+engineer+%C2%B7+madurai%2C+india;math+first.+code+second.;i+build+ml+systems+and+actually+ship+them." alt="ml engineer · math first, code second" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=8B8B8B&center=true&vCenter=true&repeat=true&width=640&height=46&lines=ml+engineer+%C2%B7+madurai%2C+india;math+first.+code+second.;i+build+ml+systems+and+actually+ship+them." alt="ml engineer · math first, code second" />
 </a>
 
 [github](https://github.com/vickii20) · [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
@@ -30,12 +30,12 @@
 
 ### stack
 
-`python` `scikit-learn` `xgboost` `pandas` `fastapi` `streamlit` `gemini` `ollama`
+`python` `machine learning` `linux internals` `cloud`
 
 ---
 
 <div align="center">
-<sub>open to ml / genai work → <a href="mailto:vigneshramamoorthy04@gmail.com">vigneshramamoorthy04@gmail.com</a></sub>
+open to ml / genai work → <a href="mailto:vigneshramamoorthy04@gmail.com">vigneshramamoorthy04@gmail.com</a>
 <br/><br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,100:4b5563&height=90&section=footer" width="100%" alt="" />
 </div>
