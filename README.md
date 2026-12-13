@@ -8,9 +8,9 @@
 
  [portfolio](https://vickiii.netlify.app) · [linkedin](https://www.linkedin.com/in/vignesh-r-64b66b2b6/) · [email](mailto:vigneshramamoorthy04@gmail.com)
 
-</div>
+<img src="https://raw.githubusercontent.com/vickii20/vickii20/main/assets/divider.svg" width="100%" alt="" />
 
----
+</div>
 
 ### now
 
@@ -32,10 +32,17 @@
 
 `python` `machine learning` `linux internals` `cloud`
 
----
-
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vickii20/vickii20/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/vickii20/vickii20/output/github-contribution-grid-snake.svg" alt="contribution snake" width="100%" />
+</picture>
+
+<br/>
+
 open to ml / genai work → <a href="mailto:vigneshramamoorthy04@gmail.com">vigneshramamoorthy04@gmail.com</a>
-<br/><br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,100:4b5563&height=90&section=footer" width="100%" alt="" />
+
 </div>
